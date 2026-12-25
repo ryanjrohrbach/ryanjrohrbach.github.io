@@ -30,7 +30,7 @@ author:
   location         : "St. Louis, MO"
   employer         : "Washington University"
   uri              : # URL
-  email            : <a href="mailto:rohrbach@wustl.edu">Send email</a>
+  email            : [rohrbach@wustl.edu](mailto:rohrbach@wustl.edu)
 
   # Academic websites
   academia         : # URL
