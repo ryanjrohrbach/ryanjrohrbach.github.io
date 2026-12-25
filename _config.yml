@@ -30,7 +30,7 @@ author:
   location         : "St. Louis, MO"
   employer         : "Washington University"
   uri              : # URL
-  email            : "rohrbach@wustl.edu" 
+  email            : <a href="mailto:rohrbach@wustl.edu">Send email</a>
 
   # Academic websites
   academia         : # URL
@@ -41,7 +41,7 @@ author:
   orcid            : "https://orcid.org/0009-0003-6878-6994"
   semantic         : # URL
   ssrn             : # URL
-  pubmed           : "X"
+  pubmed           : #
   researchgate     : # URL
   scopus           : # URL
   zotero           : # URL
