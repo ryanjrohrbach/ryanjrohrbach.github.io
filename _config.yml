@@ -24,13 +24,13 @@ repository               : "ryanjrohrbach/ryanjrohrbach.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Your Sidebar Name"
-  pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
+  name             : "Ryan J. Rohrbach"
+  pronouns         : "he/him"  
+  bio              : "PhD student in Political Science"
+  location         : "St. Louis, MO"
+  employer         : "Washington University"
   uri              : # URL
-  email            : "none@example.org" 
+  email            : "rohrbach@wustl.edu" 
 
   # Academic websites
   academia         : # URL
